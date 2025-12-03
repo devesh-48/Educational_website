@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduBlog - Simple Educational Blog</title>
+<style>
+    body { margin:0; font-family: Arial, sans-serif; background:#f5f7fa; }
+    header { background:rgb(97, 150, 17); color:#fff; padding:20px; text-align:center; font-size:28px; font-weight:bold; }
+    nav { background:#fff; padding:10px; text-align:center; box-shadow:0 2px 6px rgba(0,0,0,0.1); }
+    nav a { margin:0 12px; text-decoration:none; color:#3ac57f; font-weight:bold; }
+    .container { max-width:900px; margin:30px auto; padding:20px; }
+    .post { background:#fff; padding:20px; border-radius:10px; margin-bottom:20px; box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+    h2 { margin-top:0; color:#15d826; }
+    .tags span { background:#e3efff; padding:4px 10px; border-radius:6px; margin-right:6px; font-size:12px; }
+    .comment-box { margin-top:15px; }
+    textarea { width:100%; height:80px; padding:10px; border-radius:6px; border:1px solid #ccc; }
+    .btn { display:inline-block; margin-top:8px; padding:8px 14px; background:#6ed2a5; color:#fff; border-radius:6px; text-decoration:none; font-weight:bold; }
+</style>
+</head>
+<body>
+<header>EduBlog – Learn Something New</header>
+
+<nav>
+    <a href="#tech">Technology</a>
+    <a href="#health">Health</a>
+    <a href="#finance">Finance</a>
+</nav>
+
+<div class="container">
+
+    <div class="post" id="tech">
+        <h2>The Future of Artificial Intelligence</h2>
+        <p>Artificial Intelligence (AI) is transforming industries—from healthcare to automation. Understanding its basics is essential for the future workforce.</p>
+        <div class="tags"><span>#AI</span> <span>#Technology</span> <span>#Innovation</span></div>
+
+        <div class="comment-box">
+            <h3>Leave a Comment</h3>
+            <textarea placeholder="Write your comment..."></textarea>
+            <a class="btn">Post Comment</a>
+        </div>
+    </div>
+
+    <div class="post" id="health">
+        <h2>5 Tips for Maintaining a Healthy Lifestyle</h2>
+        <p>Simple habits like regular exercise, a balanced diet, and good sleep can drastically improve overall health and well-being.</p>
+        <div class="tags"><span>#Health</span> <span>#Wellness</span> <span>#Lifestyle</span></div>
+
+        <div class="comment-box">
+            <h3>Leave a Comment</h3>
+            <textarea placeholder="Write your comment..."></textarea>
+            <a class="btn">Post Comment</a>
+        </div>
+    </div>
+
+    <div class="post" id="finance">
+        <h2>Beginner's Guide to Saving Money</h2>
+        <p>Learning how to budget, track expenses, and invest early can help secure long‑term financial stability.</p>
+        <div class="tags"><span>#Finance</span> <span>#Money</span> <span>#Savings</span></div>
+
+        <div class="comment-box">
+            <h3>Leave a Comment</h3>
+            <textarea placeholder="Write your comment..."></textarea>
+            <a class="btn">Post Comment</a>
+        </div>
+    </div>
+
+</div>
+
+<footer style="text-align:center; padding:20px; color:#666;">© 2025 EduBlog - Learn & Grow</footer>
+
+</body>
+</html>
